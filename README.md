@@ -2,7 +2,7 @@
 
 Dashboard Power BI untuk menganalisis klaim penumpang terhadap TSA (Transportation Security Administration) yang diterima pada 2002 sampai 2015.
 
-![Tampilan dashboard](images/dashboard.jpeg)
+![Tampilan dashboard](images/Dashboard.jpeg)
 
 ## Tujuan
 
